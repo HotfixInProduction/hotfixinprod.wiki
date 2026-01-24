@@ -2,18 +2,16 @@
 
 Welcome to the documentation for our SOEN 390 project.
 
-## Quick Links
-- [Requirements Traceability](Requirements-Traceability)
-- [Backlog](Backlog)
-- [Release 1](Release-1)
-- [Sprint 1](Sprint-1)
-- [Sprint 2 Plan](Sprint-2-Plan)
-- [Architecture](Architecture)
-- [UI UX](UI-UX)
-- [Testing](Testing)
-- [Code Review Report](Code-Review-Report)
-- [Quality Measurements](Quality-Measurements)
+## Quick links
+- Backlog: [Backlog](Backlog)
+- Sprint 1: [Sprint 1](Sprint-1)
+- Sprint 2: [Sprint 2](Sprint-2)
+- Architecture: [Architecture](Architecture)
+- UI Design: [UI Design](UI-Design)
+- Testing: [Testing](Testing)
 
 ## Repo Links
 - GitHub Project Board: <PASTE YOUR PROJECT URL>
 - Codecov: <PASTE URL>
+- User stories (label query): <PASTE LINK>
+- CI (Actions): <PASTE LINK>
