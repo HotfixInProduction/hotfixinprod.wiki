@@ -1,12 +1,11 @@
-### Navigation
-[Introduction](Introduction)
+**[Introduction](Introduction)**
 
-[Meeting Minutes](Meeting-Minutes)
+**[Architecture](Architecture)**
 
-[Architecture](Architecture)
+**[User Interface Design](User-Interface-Design)**
 
-[User Interface Design](User-Interface-Design)
+**[Testing](Testing)**
 
-[Testing](Testing)
+**[Release Planning](Release-Planning)**
 
-[Release Planning](Release-Planning)
+**[Meeting Minutes](Meeting-Minutes)**
