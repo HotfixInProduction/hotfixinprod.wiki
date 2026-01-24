@@ -1,4 +1,6 @@
-# Campus Guide — Wiki
+# SOEN 390 – Project Documentation
+
+Welcome to the documentation for our SOEN 390 project.
 
 ## Quick Links
 - [Requirements Traceability](Requirements-Traceability)
