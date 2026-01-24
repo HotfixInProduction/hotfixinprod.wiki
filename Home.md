@@ -12,7 +12,7 @@ Welcome to the documentation for our SOEN 390 project.
 
 ## Repo Links
 - [GitHub Project Board](<https://github.com/orgs/HotfixInProduction/projects/1/views/1>)
-- [Codecov](<https://github.com/organizations/HotfixInProduction/settings/installations/105928953>)
+- [Codecov](<https://app.codecov.io/github/HotfixInProduction/hotfixinprod>)
 - [SonarQube](<https://github.com/organizations/HotfixInProduction/settings/installations/105824164>)
 - [User stories](<https://github.com/HotfixInProduction/hotfixinprod/issues?q=state%3Aopen%20label%3Auser-story>)
 - [CI](<https://github.com/HotfixInProduction/hotfixinprod/actions>)
