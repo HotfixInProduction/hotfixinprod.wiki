@@ -1,7 +1,7 @@
 ## SOEN390 Wiki
 
 - [Home](Home)
-- [Introduction](Introduction)
+- [Introduction](1.Introduction)
 - [Backlog](Backlog)
 - [Release Planning](Release-Planning)
   - [Sprint 1](Sprint-1)
