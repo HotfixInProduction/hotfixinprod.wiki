@@ -6,7 +6,7 @@
 - [Release Planning](Release-Planning)
   - [Sprint 1](Sprint-1)
   - [Sprint 2](Sprint-2)
-- [Architecture](Architecture)
+- [Architecture](4.-Architecture)
   - [Domain Model](Domain-Model)
   - [Component Diagram](Component-Diagram)
   - [ER Diagram](ER-Diagram)
