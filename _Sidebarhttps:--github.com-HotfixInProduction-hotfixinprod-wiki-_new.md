@@ -11,7 +11,7 @@
   - [Component Diagram](4.-Architecture)
   - [ER Diagram](4.-Architecture)
   - [Library Analysis](4.-Architecture)
-- [UI Design](UI-Design)
+- [UI Design](5.-User-Interface-Design)
   - [Personas](Personas)
   - [Equity & Accessibility](Equity-and-Accessibility)
   - [Mockups](Mockups)
