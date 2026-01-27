@@ -7,7 +7,7 @@
   - [Sprint 1](Sprint-1)
   - [Sprint 2](Sprint-2)
 - [Architecture](4.-Architecture)
-  - [Domain Model](Domain-Model)
+  - [Domain Model](4.-Architecture#42-domain-model)
   - [Component Diagram](Component-Diagram)
   - [ER Diagram](ER-Diagram)
   - [Library Analysis](Library-Analysis)
