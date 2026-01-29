@@ -6,9 +6,9 @@ Welcome to the documentation for our SOEN 390 project.
 - [Backlog](Backlog)
 - [Sprint 1](Sprint-1)
 - [Sprint 2](Sprint-2)
-- [Architecture](Architecture)
-- [UI Design](UI-Design)
-- [Testing](Testing)
+- [Architecture](4.-Architecture)
+- [UI Design](5.-User-Interface-Design)
+- [Testing](6.-Testing)
 
 ## Repo Links
 - [GitHub Project Board](<https://github.com/orgs/HotfixInProduction/projects/1/views/1>)
