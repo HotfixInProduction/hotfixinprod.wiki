@@ -30,11 +30,27 @@ During this sprint the team focused on:
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/63b3c52d-9e92-4d24-9963-6785570dbb29" />
 
 ## Sprint 1 retrospective
-- Keep doing:
-- Start doing:
-- Stop doing:
-- Do more of:
-- Do less of:
+
+### Keep Doing
+- Daily scrum meetings  
+- Clear documentation of decisions  
+- Collaborative design discussions  
+
+### Start Doing
+- Time-boxing meetings more strictly 
+
+### Stop Doing
+- Waiting for full team consensus on minor decisions before taking action
+- Overcomplicating solutions instead of using simpler approaches
+
+### Do More Of
+- Updating GitHub Project board in real-time  
+- Writing concise documentation  
+- Cross-checking acceptance criteria  
+
+### Do Less Of
+- Over-planning minor technical details  
+- Long unstructured meetings  
 
 ## Product owner feedback
 - Backlog feedback:
