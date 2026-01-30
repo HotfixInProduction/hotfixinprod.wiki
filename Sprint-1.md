@@ -12,6 +12,20 @@ During this sprint the team focused on:
 - Planning epics, user stories, and Sprint 2 tasks  
 
 
+## Challenges & Adjustments
+
+- **Task definition and estimation:** Some tasks initially lacked sub-task breakdowns and story point estimates, which made it difficult to measure velocity accurately. Adjustments were made by defining independent tasks and sub-tasks, and estimating them for better planning.  
+
+- **Persona refinement:** Original personas were too generic. We spent additional time giving them names, ages, and proficiency levels to better inform feature design decisions.  
+
+- **Mockups and feature coverage:** Creating mobile-view mockups that covered all upcoming features and annotating each component with links to user stories required iterative refinements. This added some overhead to the planning process.  
+
+- **Domain model and component diagram adjustments:** Feedback from the product owner required refining our domain model and component diagram, including initial class diagrams and considering potential design patterns.  
+
+- **Library evaluation:** Comparative analysis of external libraries (pros/cons and selection rationale) took additional time to ensure informed decisions for implementation.  
+
+
+
 ## Burndown
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/63b3c52d-9e92-4d24-9963-6785570dbb29" />
 
