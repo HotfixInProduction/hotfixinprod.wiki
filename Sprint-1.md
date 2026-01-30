@@ -11,21 +11,9 @@ During this sprint the team focused on:
 - Defining the domain model, component diagram, and personas  
 - Planning epics, user stories, and Sprint 2 tasks  
 
-## Sprint table
-| Story ID | Description                                             | Planned USP | Status |
-|-----------|----------------------------------------------------------|-------------|--------|
-| US-1.1    | Define Personas                                          | 3           | DONE   |
-| US-1.2    | Create Domain Model                                      | 4           | DONE   |
-| US-1.3    | Create Component Diagram                                 | 4           | DONE   |
-| US-1.4    | Define Epics and User Stories with Acceptance Criteria   | 5           | DONE   |
-| US-1.5    | Create UI Mockups for Sprint 2                           | 4           | DONE   |
-| **Total** |                                                          | **20**      | **20** |
-
-
-**Velocity:** X / Y
 
 ## Burndown
-(Add chart image or link)
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/63b3c52d-9e92-4d24-9963-6785570dbb29" />
 
 ## Sprint 1 retrospective
 - Keep doing:
