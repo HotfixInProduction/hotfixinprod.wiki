@@ -29,7 +29,7 @@ During this sprint the team focused on:
 ## Burndown
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/63b3c52d-9e92-4d24-9963-6785570dbb29" />
 
-## Sprint 1 retrospective
+## Sprint 1 Retrospective
 
 ### Keep Doing
 - Daily scrum meetings  
