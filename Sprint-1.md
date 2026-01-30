@@ -53,6 +53,23 @@ During this sprint the team focused on:
 - Long unstructured meetings  
 
 ## Product owner feedback
-- Backlog feedback:
-- Mockup feedback:
-- Action items:
+
+## Backlog Feedback
+- Define sub-tasks of each user story and estimate their story points and plan sub-tasks accordingly  
+- Identify tasks not directly related to a user story, define them independently, and estimate/plan them like sub-tasks  
+- Ensure all work that consumes a team member’s time is defined and planned to measure team velocity  
+- Give personas more life and personality (name, age, level of proficiency)  
+- Focus on characteristics of personas that may affect feature design  
+
+## Mockup Feedback
+- Use mobile view for mockups  
+- Cover all features that will be implemented in the next sprint  
+- Annotate mockups with explanations for each component  
+- Link mockup components to corresponding user stories  
+
+## Action Items
+- Refine domain model and component diagram based on feedback  
+- Add an initial class diagram and consider potential design patterns in the wiki; update them as the project progresses  
+- Evaluate external libraries with pros/cons and provide rationale for choosing one over others  
+- Send results of Sprint 2 planning session  
+- Send results of retrospective session  
