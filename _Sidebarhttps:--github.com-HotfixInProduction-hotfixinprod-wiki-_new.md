@@ -8,7 +8,7 @@
   - [Sprint 2](https://github.com/HotfixInProduction/hotfixinprod/wiki/3.-Release-Planning#sprint-2-jan-26--feb-8)
 - [Architecture](4.-Architecture)
   - [Domain Model](4.-Architecture#42-domain-model)
-  - [Component Diagram](4.-Architecture)
+  - [Component Diagram](4.-Architecture#43-component-diagram)
   - [ER Diagram](4.-Architecture)
   - [Class Diagram](4.-Architecture)
   - [Design Patterns](4.-Architecture)
