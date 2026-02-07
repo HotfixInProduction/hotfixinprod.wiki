@@ -4,7 +4,7 @@
 - [Introduction](1.-Introduction)
 - [Backlog](Backlog)
 - [Release Planning](3.-Release-Planning)
-  - [Sprint 1](Sprint-1)
+  - [Sprint 1](https://github.com/HotfixInProduction/hotfixinprod/wiki/3.-Release-Planning#sprint-1-jan-12--jan-25)
   - [Sprint 2](Sprint-2)
 - [Architecture](4.-Architecture)
   - [Domain Model](4.-Architecture)
