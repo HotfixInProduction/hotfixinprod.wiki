@@ -21,10 +21,17 @@
 * security vulnerabilities
 > https://github.com/HotfixInProduction/hotfixinprod/commit/3856c00c61bfa07195817a52e847a08e6a7b279c
 > https://github.com/HotfixInProduction/hotfixinprod/commit/56d2021eb157df731d3862f94af57c5a6b4095eb
-* code convention violations
+> https://github.com/HotfixInProduction/hotfixinprod/commit/1367e0f24873f792ec62229174765f01a6d581fc
+* Code convention violations
 > https://github.com/HotfixInProduction/hotfixinprod/commit/03aead79d4ce0ac909a2bd5d1f6660dced4cab6d
 > https://github.com/HotfixInProduction/hotfixinprod/commit/2e50ff7e88eb59b33789ae6b69f088f6386adbe6
 > https://github.com/HotfixInProduction/hotfixinprod/commit/e85ca2b2f37bacb0334e9230f002af3a5419e180
+> https://github.com/HotfixInProduction/hotfixinprod/commit/61441706cc86b5b698721c33cc390104c66be67e
+* Refactoring
+> https://github.com/HotfixInProduction/hotfixinprod/commit/e85ca2b2f37bacb0334e9230f002af3a5419e180
+> https://github.com/HotfixInProduction/hotfixinprod/commit/2e50ff7e88eb59b33789ae6b69f088f6386adbe6
+> https://github.com/HotfixInProduction/hotfixinprod/commit/cd4e7bee1798322b66dc0eae9c3241b8703d90e0
+> https://github.com/HotfixInProduction/hotfixinprod/commit/1367e0f24873f792ec62229174765f01a6d581fc
 
 # Evolution Charts
 
