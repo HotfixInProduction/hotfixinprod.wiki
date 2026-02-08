@@ -15,7 +15,7 @@
   - [External Libraries](4.-Architecture#47-external-libraries)
 - [UI Design](5.-User-Interface-Design)
   - [Personas](5.-User-Interface-Design#51-personas)
-  - [Equity & Accessibility](5.-User-Interface-Design)
+  - [Equity & Accessibility](5.-User-Interface-Design#52-equity-and-accessibility)
   - [Mockups](5.-User-Interface-Design)
 - [Testing](6.-Testing)
   - [Unit Testing](6.-Testing)
