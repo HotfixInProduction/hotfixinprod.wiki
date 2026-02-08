@@ -17,6 +17,15 @@
 * code convention violations :
 > * Code Smells : 10 
 
+# Commits and Pull Requests 
+* security vulnerabilities
+> https://github.com/HotfixInProduction/hotfixinprod/commit/3856c00c61bfa07195817a52e847a08e6a7b279c
+> https://github.com/HotfixInProduction/hotfixinprod/commit/56d2021eb157df731d3862f94af57c5a6b4095eb
+* code convention violations
+> https://github.com/HotfixInProduction/hotfixinprod/commit/03aead79d4ce0ac909a2bd5d1f6660dced4cab6d
+> https://github.com/HotfixInProduction/hotfixinprod/commit/2e50ff7e88eb59b33789ae6b69f088f6386adbe6
+> https://github.com/HotfixInProduction/hotfixinprod/commit/e85ca2b2f37bacb0334e9230f002af3a5419e180
+
 # Evolution Charts
 
 <img width="1284" height="243" alt="Screenshot 2026-02-08 133123" src="https://github.com/user-attachments/assets/c6868c4b-0aaa-4273-ac84-2375481cbd83" />
