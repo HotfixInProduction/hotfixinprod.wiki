@@ -6,6 +6,7 @@
 - [Release Planning](3.-Release-Planning)
   - [Sprint 1](https://github.com/HotfixInProduction/hotfixinprod/wiki/3.-Release-Planning#sprint-1-jan-12--jan-25)
   - [Sprint 2](https://github.com/HotfixInProduction/hotfixinprod/wiki/3.-Release-Planning#sprint-2-jan-26--feb-8)
+  - [Sprint 3](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-3)
 - [Architecture](4.-Architecture)
   - [Domain Model](4.-Architecture#42-domain-model)
   - [Component Diagram](4.-Architecture#43-component-diagram)
