@@ -6,7 +6,7 @@ The goal of Sprint 3 was to advance the campus navigation system by enhancing ma
 ## Sprint summary
 During this sprint the team focused on:
 
-- Enhancing building information display, including showing the current building and additional building details 
+- the building information display, including showing the current building and additional building details 
 - Improving route selection features, including start/destination selection and map directions
 - Handling location permissions and setting current building as the start location
 - Updating the weekly calendar UI for classes and connecting to Google Calendar
@@ -19,17 +19,17 @@ During this sprint the team focused on:
 
 - **Map visualization accuracy:** Ensuring route directions, building labels, and auto-zoom functionality worked consistently across campuses required iterative debugging.
 
-- **Permissions handling:** Users denying location access introduced additional edge cases, which required proper handling in the workflow.
+- **Permissions handling:** Handeling user data with their consent.
 
-- **Calendar integration:** Synchronizing with Google Calendar and displaying weekly schedules involved resolving API connectivity and UI alignment issues. 
+- **Calendar integration:** Synchronizing with Google Calendar and displaying weekly schedules involved resolving API connection and UI issues. 
 
 | Story ID | Planned USP | Status |
 |----------|------------|--------|
 | 3.1      | 6          |   Done |
 | 2.3      | 8          |   Done |
 | 2.2      | 6          |   Done |
-| 2.4      | 1          |     Done     |
-| 4.1      | 4          |     Done     |
+| 2.4      | 1          |   Done |
+| 4.1      | 4          |   Done |
 | **Total**| **25**     |        |
 
 Sprint Velocity: 25 USPs
