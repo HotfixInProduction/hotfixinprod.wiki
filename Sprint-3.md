@@ -30,7 +30,6 @@ During this sprint the team focused on:
 | 2.2      | 6          |   Done |
 | 2.4      | 1          |     Done     |
 | 4.1      | 4          |     Done     |
-|----------|------------|--------|
 | **Total**| **25**     |        |
 
 Sprint Velocity: 25
