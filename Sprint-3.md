@@ -33,7 +33,7 @@ During this sprint the team focused on:
 |----------|------------|--------|
 | **Total**| **25**     |        |
 
-Sprint Velocity: 
+Sprint Velocity: 25
 
 
 ## Burndown
