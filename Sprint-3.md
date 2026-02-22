@@ -32,7 +32,7 @@ During this sprint the team focused on:
 | 4.1      | 4          |     Done     |
 | **Total**| **25**     |        |
 
-Sprint Velocity: 25
+Sprint Velocity: 25 USPs
 
 
 ## Burndown
