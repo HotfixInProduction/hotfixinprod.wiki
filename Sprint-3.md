@@ -7,12 +7,12 @@ The goal of Sprint 3 was to advance the campus navigation system by enhancing ma
 During this sprint the team focused on:
 
 - the building information display, including showing the current building and additional building details 
-- Improving route selection features, including start/destination selection and map directions
-- Handling location permissions and setting current building as the start location
-- Updating the weekly calendar UI for classes and connecting to Google Calendar
-- Enhancing map features, such as auto-zoom to route and building code label visibility
-- Supporting multiple transportation modes
-- Refining UI/UX elements, ensuring consistent labeling, route display, and building selection workflows
+- improving route selection features, including start/destination selection and map directions
+- handling location permissions and setting current building as the start location
+- updating the weekly calendar UI for classes and connecting to Google Calendar
+- enhancing map features, such as auto-zoom to route and building code label visibility
+- supporting multiple transportation modes
+- refining UI/UX elements, ensuring consistent labeling, route display, and building selection workflows
 
 
 ## Challenges & Adjustments
