@@ -46,7 +46,7 @@ Sprint Velocity: 25 USPs
 - The codebase remained stable and ran smoothly.
 - We successfully implemented the scheduling feature and directions functionality.
 - Pull requests were more detailed, and team members exchanged information efficiently.
-- Team communication improved, with increased participation and faster response times.
+- Team communication improved. We increased participation and faster response times.
 
 ---
 
