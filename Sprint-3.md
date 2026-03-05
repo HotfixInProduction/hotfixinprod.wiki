@@ -41,26 +41,36 @@ Sprint Velocity: 25 USPs
 ## Sprint 3 Retrospective
 <img width="1196" height="840" alt="image" src="https://github.com/user-attachments/assets/2f419ebd-a49f-493c-84b7-fd4640c4192b" />
 
-## What Went Well
+## Keep doing:
 
-- The codebase remained stable and ran smoothly.
-- We successfully implemented the scheduling feature and directions functionality.
-- Pull requests were more detailed, and team members exchanged information efficiently.
-- Team communication improved. We increased participation and faster response times.
-
----
-
-## What Didn’t Go Well
-
-- There were frequent merge conflicts while implementing the Directions API changes.
-- Many tasks were sequential and dependent on one another, which created time constraints.
-- Some tasks lacked clarity, particularly regarding delivery estimates and dependencies, requiring additional clarification.
+- Maintain codebase and ensure that it runs smoothly.
+- Successfully implement the planned functionality.
+- Pull requests were more detailed, and team members exchanged information efficiently, so we continue working and communicating in this way.
 
 ---
 
-## Action Items – How We Improve
+## Start doing
 
+- Our team communication increased participation and fast responses in the previous sprint, we need to start involving all members more to achieve more efficient results.
+- There were frequent merge conflicts while implementing the Directions API changes, we need to communicate who is working on what and what PRs are under review better.
 - Increase communication between user stories to better align development efforts.
 - Plan task chronology more carefully (define what should be done first and what should follow).
+
+---
+
+## Stop doing
+
+- Many tasks were sequential and dependent on one another, which created time constraints, we need to stop planning features that are not well connected to each other to prevent team members from straying from the main goals of the sprint.
+- Some tasks lacked clarity, particularly regarding delivery estimates and dependencies, requiring additional clarification, this needs to be changed.
+
+
+---
+
+## Do more of
 - Assign a tentative schedule so dependent tasks can begin and finish on time.
 - Review task estimates and dependencies more thoroughly during sprint planning.
+
+---
+
+## Do less of
+- Leaving tasks unclear or without enough clarification regarding delivery details.
