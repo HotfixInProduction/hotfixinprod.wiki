@@ -27,3 +27,4 @@
 - [Refactoring](9.-Refactoring-Report)
 - [Quality Measurements](10.-Quality-Measurements)
 - [Ethics](11.-Professional-ethics-and-accountability)
+- [Meeting Minutes](2.-Meeting-Minutes)
