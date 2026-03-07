@@ -11,6 +11,8 @@ During this sprint the team focused on:
 - Defining the domain model, component diagram, and personas  
 - Planning epics, user stories, and Sprint 2 tasks  
 
+## Sprint Stats
+
 
 ## Challenges & Adjustments
 
