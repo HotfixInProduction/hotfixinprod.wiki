@@ -15,6 +15,8 @@ During this sprint the team focused on:
 - Preparing the Release 1 presentation and documenting quality measurements
 - Creating UI mockups for upcoming Sprint 3 features
 
+## Sprint Stats
+
 
 ## Challenges & Adjustments
 
