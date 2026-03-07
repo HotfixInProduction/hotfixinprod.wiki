@@ -52,5 +52,7 @@ During this sprint the team focused on:
 
 - **Task organization with increased scope:** With more user stories implemented compared to Sprint 1, tasks needed clearer ownership and status tracking to maintain visibility of progress.  
 
+## Product Owner Feedback
+
 
 
