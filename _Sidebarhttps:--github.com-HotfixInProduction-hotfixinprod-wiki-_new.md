@@ -4,7 +4,7 @@
 - [Introduction](1.-Introduction)
 - [Backlog](Backlog)
 - [Requirements Traceability](Requirements-Traceability)
-- [Release Planning](3.-Release-Planning)
+- [Release Planning](Release-Planning)
   - [Sprint 1](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-1)
   - [Sprint 2](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-2)
   - [Sprint 3](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-3)
