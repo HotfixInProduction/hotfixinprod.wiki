@@ -39,8 +39,6 @@ During this sprint the team focused on:
 - Over-planning minor technical details  
 - Long unstructured meetings  
 
-## Product Owner Feedback
-
 ## Challenges & Adjustments
 
 - **Task definition and estimation:** Some tasks initially lacked sub-task breakdowns and story point estimates, which made it difficult to measure velocity accurately. Adjustments were made by defining independent tasks and sub-tasks, and estimating them for better planning.  
