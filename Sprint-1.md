@@ -18,23 +18,6 @@ During this sprint the team focused on:
 
 ## Sprint Retrospective
 
-## Product Owner Feedback
-
-## Challenges & Adjustments
-
-- **Task definition and estimation:** Some tasks initially lacked sub-task breakdowns and story point estimates, which made it difficult to measure velocity accurately. Adjustments were made by defining independent tasks and sub-tasks, and estimating them for better planning.  
-
-- **Persona refinement:** Original personas were too generic. We spent additional time giving them names, ages, and proficiency levels to better inform feature design decisions.  
-
-- **Mockups and feature coverage:** Creating mobile-view mockups that covered all upcoming features and annotating each component with links to user stories required iterative refinements. This added some overhead to the planning process.  
-
-- **Domain model and component diagram adjustments:** Feedback from the product owner required refining our domain model and component diagram, including initial class diagrams and considering potential design patterns.  
-
-- **Library evaluation:** Comparative analysis of external libraries (pros/cons and selection rationale) took additional time to ensure informed decisions for implementation.  
-
-
-## Sprint 1 Retrospective
-
 ### Keep Doing
 - Daily scrum meetings  
 - Clear documentation of decisions  
@@ -55,6 +38,21 @@ During this sprint the team focused on:
 ### Do Less Of
 - Over-planning minor technical details  
 - Long unstructured meetings  
+
+## Product Owner Feedback
+
+## Challenges & Adjustments
+
+- **Task definition and estimation:** Some tasks initially lacked sub-task breakdowns and story point estimates, which made it difficult to measure velocity accurately. Adjustments were made by defining independent tasks and sub-tasks, and estimating them for better planning.  
+
+- **Persona refinement:** Original personas were too generic. We spent additional time giving them names, ages, and proficiency levels to better inform feature design decisions.  
+
+- **Mockups and feature coverage:** Creating mobile-view mockups that covered all upcoming features and annotating each component with links to user stories required iterative refinements. This added some overhead to the planning process.  
+
+- **Domain model and component diagram adjustments:** Feedback from the product owner required refining our domain model and component diagram, including initial class diagrams and considering potential design patterns.  
+
+- **Library evaluation:** Comparative analysis of external libraries (pros/cons and selection rationale) took additional time to ensure informed decisions for implementation.  
+
 
 ## Product owner feedback
 
