@@ -1,4 +1,4 @@
-# Sprint 2 (Jan 26 – Feb 8)
+# Sprint 2 (Jan 25 – Feb 8)
 
 ## Sprint goal
 Sprint 2 focused on implementing the initial core functional features related to campus navigation and map interaction. The team's goal was to deliver the first working version of the system that allows users to view campus maps, distinguish campus buildings, switch between campuses, and detect their current location while also establishing an initial testing process.
