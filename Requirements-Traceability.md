@@ -1,5 +1,3 @@
-# Requirements Traceability
-
 This table maps the project requirements to EPICs and user stories.
 
 | Requirement | EPIC | User Stories |
