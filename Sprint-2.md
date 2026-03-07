@@ -23,9 +23,9 @@ During this sprint the team focused on:
 | 1.2        | 6          |  DONE|
 | 1.3        | 2          |  DONE|
 | 1.4        | 13          |  DONE|
-| 1.5        | 0          |  DONE|
+| 1.5        | 9          |  DONE|
 | 2.1        | 7          |  DONE|
-| **Total**| **0**     |        |
+| **Total**| **42**     |    **42**    |
 
 ## Burndown
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/b20da85a-8af8-426b-8bf4-aad0e764d474" />
