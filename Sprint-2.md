@@ -54,7 +54,16 @@ During this sprint the team focused on:
 
 ## Product Owner Feedback
 
-The team should ensure that everyone arrives on time for meetings to maintain productivity and coordination. There is no need to explicitly define separate tasks for writing unit or integration tests or for reviewing other tasks, as these activities should be naturally integrated into the development workflow. In the mockups, an actual map should be used so that the interface resembles the real application as closely as possible. The class diagram must also be updated to reflect the recent refactorings made to the App. Additionally, an acceptance test (AT) should be added for each user story (US) in sprints 2 and 3 so they can be reviewed and signed. The interface should include an indicator displaying the names of buildings. Pull request (PR) descriptions should maintain a consistent level of detail, and all project discussions should be aggregated within PRs rather than on Discord to ensure they remain trackable. While Copilot can assist with reviews, every PR must still be reviewed by a human reviewer. Finally, code coverage results should be uploaded and tracked in Sonar.
+* Please be on time for the meetings
+* No need to define tasks for writing unit/integration tests and reviewing other tasks
+* In the mockups, use an actual map (make it as close as possible to the real application)
+* Update your class diagram based on your refactorings (App)
+* Add an AT for each US of sprint 2 and 3 for me to sign
+* Add an indicator for the name of the buildings
+* Use the same level of detail for PR descriptions
+* Aggregate all discussions in PRs instead of discord (to be trackable)
+* Copilot is only a review assistant, each PR needs to have a human reviewer 
+* Upload coverage in Sonar
 
 
 
