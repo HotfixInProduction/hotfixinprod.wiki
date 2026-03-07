@@ -18,6 +18,9 @@ During this sprint the team focused on:
 ## Sprint Stats
 
 
+## Burndown
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/b20da85a-8af8-426b-8bf4-aad0e764d474" />
+
 ## Challenges & Adjustments
 
 - **Map visualization and building data:** Ensuring all campus building coordinates were correctly represented required careful verification and iteration, as incorrect polygon rendering caused UI inconsistencies.
@@ -28,8 +31,7 @@ During this sprint the team focused on:
 
 - **Task organization with increased scope:** With more user stories implemented compared to Sprint 1, tasks needed clearer ownership and status tracking to maintain visibility of progress.  
 
-## Burndown
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/b20da85a-8af8-426b-8bf4-aad0e764d474" />
+
 
 ## Sprint 2 Retrospective
 
