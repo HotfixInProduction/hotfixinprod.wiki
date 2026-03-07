@@ -36,7 +36,7 @@ Sprint Velocity: 25 USPs
 
 
 ## Burndown
-<img width="639" height="479" alt="image" src="https://github.com/user-attachments/assets/90057879-66ab-45ca-9321-afa34e2deafb" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/0c011a57-2062-4991-b0dc-38c020c1d45b" />
 
 ## Sprint 3 Retrospective
 <img width="1196" height="840" alt="image" src="https://github.com/user-attachments/assets/2f419ebd-a49f-493c-84b7-fd4640c4192b" />
