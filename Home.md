@@ -11,6 +11,8 @@ Welcome to the documentation for our SOEN 390 project.
 ## Release Planning
 - [Sprint 1](Sprint-1)
 - [Sprint 2](Sprint-2)
+- [Sprint 2](Sprint-3)
+- [Sprint 2](Sprint-4)
 
 ## Repo Links
 - [GitHub Project Board](<https://github.com/orgs/HotfixInProduction/projects/1/views/1>)
