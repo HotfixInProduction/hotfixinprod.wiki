@@ -27,7 +27,7 @@ During this sprint, the team focused on:
 | 4.2        | 18          |  DONE|
 | **Total**| **39**     |    **39**    |
 
-Sprint velocity: 33
+Sprint velocity: 39
 
 ## Burndown
 
