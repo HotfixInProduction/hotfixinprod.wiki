@@ -25,14 +25,16 @@ During this sprint the team focused on:
 
 | Story ID | Planned USP | Status |
 |----------|------------|--------|
-| 3.1      | 6          |   Done |
+| 2.2      | 5          |   Done |
 | 2.3      | 8          |   Done |
-| 2.2      | 6          |   Done |
-| 2.4      | 1          |   Done |
-| 4.1      | 4          |   Done |
-| **Total**| **25**     |        |
+| 2.4      | 2          |   Done |
+| 2.5      | 5          |   Done |
+| 3.1      | 8          |   Done |
+| 3.6      | 2          |   Done |
+| 4.1      | 11          |   Done |
+| **Total**| **41**     |    **41**    |
 
-Sprint Velocity: 25 USPs
+Sprint Velocity: 41 USPs
 
 
 ## Burndown
