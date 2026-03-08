@@ -4,6 +4,7 @@ Welcome to the documentation for our SOEN 390 project.
 
 ## Quick links
 - [Backlog](Backlog)
+- [Requirement Trace](6.-Testing)
 - [Architecture](4.-Architecture)
 - [UI Design](5.-User-Interface-Design)
 - [Testing](6.-Testing)
