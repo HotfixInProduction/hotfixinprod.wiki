@@ -76,3 +76,18 @@ Sprint Velocity: 41 USPs
 - **Permissions handling:** Handeling user data with their consent.
 
 - **Calendar integration:** Synchronizing with Google Calendar and displaying weekly schedules involved resolving API connection and UI issues. 
+
+## Product Owner Feedback
+
+Well done team, here are some notes for adjustments:
+
+* Enrich and finalize class diagram 
+* Prepare all the ATs for all the USs that (use the same naming as US)
+* You can eliminate the dev branch to let sonar track your main
+* Define some tasks for refactoring dedicated efforts. make sure to consider refactoring opportunities during PR review
+* Increase the level of detail in PR review
+* Sync mockups with the application (ideal to firstly design and then implement them)
+* Find some bugs in main branch and add some tasks for them. You can report PR comments related to bugs too.
+* Find a framework for usability testing
+* Write your retro results in the documentation template format (5 columns)
+* During the retro session, come up with solutions for the problems as actions for the next sprint
