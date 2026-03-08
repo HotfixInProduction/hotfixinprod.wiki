@@ -25,7 +25,7 @@ During this sprint, the team focused on:
 | 3.3        | 5          |  DONE|
 | 3.4        | 5          |  DONE|
 | 4.2        | 18          |  DONE|
-| **Total**| **39**     |    **33**    |
+| **Total**| **39**     |    **39**    |
 
 Sprint velocity: 33
 
