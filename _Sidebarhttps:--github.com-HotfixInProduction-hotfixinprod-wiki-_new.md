@@ -25,7 +25,7 @@
   - [Coverage](https://github.com/HotfixInProduction/hotfixinprod/wiki/6.-Testing#62-test-code-coverage)
   - [Acceptance Testing](https://github.com/HotfixInProduction/hotfixinprod/wiki/6.-Testing#63-acceptance-testing)
   - [System/End-2-End Tests](https://github.com/HotfixInProduction/hotfixinprod/wiki/6.-Testing#64-systemend-2-end-tests)
-  - [Usability Testing](6.-Testing)
+  - [Usability Testing](https://github.com/HotfixInProduction/hotfixinprod/wiki/6.-Testing#65-usability-testing)
 - [Defects](7.-Defect-Tracking-Report)
 - [Code Review](8.-Code-Review-Report)
 - [Refactoring](9.-Refactoring-Report)
