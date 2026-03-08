@@ -8,7 +8,7 @@ Welcome to the documentation for our SOEN 390 project.
 - [UI Design](5.-User-Interface-Design)
 - [Testing](6.-Testing)
 
-## Release Planning
+## Sprint Overview
 - [Sprint 1](Sprint-1)
 - [Sprint 2](Sprint-2)
 - [Sprint 3](Sprint-3)
