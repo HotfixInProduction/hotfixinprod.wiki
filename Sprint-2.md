@@ -27,6 +27,8 @@ During this sprint the team focused on:
 | 2.1        | 7          |  DONE|
 | **Total**| **42**     |    **42**    |
 
+Sprint velocity: 42
+
 ## Burndown
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/b20da85a-8af8-426b-8bf4-aad0e764d474" />
 
