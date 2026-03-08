@@ -1,10 +1,20 @@
 # Sprint 4 (Feb 22 – Mar 08)
 
 ## Sprint goal
-
+The goal of Sprint 4 was to improve the campus navigation system by adding indoor navigation features and making route visualization clearer and easier to follow. During this sprint, we also improved the calendar feature by connecting it to the user’s Google Calendar so their upcoming events could be retrieved and the next class could be displayed in the app. Another focus was supporting additional transportation options, such as the Concordia shuttle service, while refining map data and route information to make navigation across campus more accurate and user-friendly.
 
 ## Sprint summary
+During this sprint, the team focused on:
 
+- implementing the shortest path logic for indoor navigation within the same floor of a building  
+- integrating indoor path visualization so routes can be displayed directly on floor plans  
+- refactoring the indoor map structure and floor plan data to better support indoor routing  
+- adding the Concordia shuttle service as another transportation option in the navigation system  
+- improving route visualization by using different colors and updating how routes are drawn depending on the transportation mode  
+- improving the Google Calendar feature by retrieving the user’s calendars, allowing them to select which calendars to use, and preparing event data that includes classroom locations  
+- improving building map data and polygon information to make the campus map more accurate  
+- refining route direction information and making improvements to the map UI  
+- updating UI mockups based on feedback from the previous sprint
 
 ## Sprint Stats
 
