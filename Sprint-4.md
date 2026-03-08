@@ -30,6 +30,11 @@ Sprint velocity: 33
 
 ## Burndown
 
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/9a7b2a92-cda4-4f95-8be3-3a51dc293b23" />
+
+
+Will be updated March 09 2026, software needs a day's delay to calculate properly
+
 ## Sprint Retrospective
 
 ### Keep Doing
