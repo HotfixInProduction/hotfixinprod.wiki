@@ -36,21 +36,41 @@ Sprint velocity: 33
 Will be updated March 09 2026, software needs a day's delay to calculate properly
 
 ## Sprint Retrospective
+----
 <img width="1620" height="765" alt="image" src="https://github.com/user-attachments/assets/213f420b-d44e-42bb-abac-3cfcbe0dbf0a" />
+----
+### What should we keep doing in this sprint?
+- Assign tasks evenly across the team
+- Perform thorough and respectful code reviews
+- Implement user stories in advance and give constructive feedback on PRs
+- Test code thoroughly and provide thoughtful reviews
+- Engage in discussion during PRs
 
-### Keep Doing
- 
+### What should we start doing in the next sprint?
+- Begin working on tasks earlier in the sprint
+- Allocate ~10% of sprint capacity to technical debt or refactoring
+- Set internal deadlines within the sprint to stay organized and reduce dependency conflicts
+- Fix task chronology issues so some tasks are completed earlier or later as needed
+- Spread out tasks in a structured order to reduce merge conflicts
 
-### Start Doing
+### What should we stop doing?
+- Working in silos
+- Holding meetings without clear agendas or objectives
+- Leaving PRs open for too long (causing merge conflicts)
+- Working without communication with other team members
+- Ignoring messages during breaks
 
+### What should we do more of?
+- Improve communication within the team
+- Post updates on Discord more frequently
+- Hold team members accountable for work quality
+- Add more comments on GitHub
+- Communicate more closely with teammates working on the same user story
 
-### Stop Doing
-
-
-### Do More Of
- 
-
-### Do Less Of
+### What should we do less of?
+- Procrastinating
+- Staying silent when bottlenecked until it's too late
+- Attending meetings without clear structure
 
 
 ## Challenges & Adjustments 
