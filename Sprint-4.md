@@ -49,6 +49,11 @@ Sprint velocity: 33
 
 ## Challenges & Adjustments 
 
+- **Indoor navigation implementation:** Implementing the shortest path logic for indoor navigation and connecting it with the floor plans required reorganizing how building and map data were structured in the system.
+
+- **Calendar event parsing:** Extracting classroom locations from Google Calendar events required creating and testing regular expressions (regex) to correctly identify course codes and room locations from different event titles and formats.
+
+- **Transportation integration:** Adding support for the Concordia shuttle and multiple transportation modes required updating the route rendering logic and adjusting how routes are displayed on the map.
 
 ## Product owner feedback
 
