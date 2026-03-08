@@ -37,9 +37,8 @@ Will be updated March 09 2026, software needs a day's delay to calculate properl
 
 ## Sprint Retrospective
 
-----
 <img width="1620" height="765" alt="image" src="https://github.com/user-attachments/assets/213f420b-d44e-42bb-abac-3cfcbe0dbf0a" />
-----
+
 
 ### Keep doing?
 - Assign tasks evenly across the team
