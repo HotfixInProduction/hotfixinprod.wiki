@@ -14,14 +14,7 @@ During this sprint the team focused on:
 - supporting multiple transportation modes
 - refining UI/UX elements, ensuring consistent labeling, route display, and building selection workflows
 
-
-## Challenges & Adjustments
-
-- **Map visualization accuracy:** Ensuring route directions, building labels, and auto-zoom functionality worked consistently across campuses required iterative debugging.
-
-- **Permissions handling:** Handeling user data with their consent.
-
-- **Calendar integration:** Synchronizing with Google Calendar and displaying weekly schedules involved resolving API connection and UI issues. 
+## Sprint Stats
 
 | Story ID | Planned USP | Status |
 |----------|------------|--------|
@@ -36,9 +29,18 @@ During this sprint the team focused on:
 
 Sprint Velocity: 41 USPs
 
-
 ## Burndown
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/0c011a57-2062-4991-b0dc-38c020c1d45b" />
+
+## Challenges & Adjustments
+
+- **Map visualization accuracy:** Ensuring route directions, building labels, and auto-zoom functionality worked consistently across campuses required iterative debugging.
+
+- **Permissions handling:** Handeling user data with their consent.
+
+- **Calendar integration:** Synchronizing with Google Calendar and displaying weekly schedules involved resolving API connection and UI issues. 
+
+
 
 ## Sprint 3 Retrospective
 <img width="1196" height="840" alt="image" src="https://github.com/user-attachments/assets/2f419ebd-a49f-493c-84b7-fd4640c4192b" />
