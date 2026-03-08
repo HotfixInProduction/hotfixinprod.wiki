@@ -24,6 +24,7 @@
   - [Unit Testing](6.-Testing)
   - [Coverage](6.-Testing)
   - [Acceptance Testing](6.-Testing)
+  - [Usability Testing](6.-Testing)
 - [Defects](7.-Defect-Tracking-Report)
 - [Code Review](8.-Code-Review-Report)
 - [Refactoring](9.-Refactoring-Report)
