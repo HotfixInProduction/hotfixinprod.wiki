@@ -19,7 +19,6 @@ During this sprint the team focused on:
 | **Total**| **0**     |        |
 
 ## Burndown
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/63b3c52d-9e92-4d24-9963-6785570dbb29" />
 
 ## Sprint Retrospective
 
