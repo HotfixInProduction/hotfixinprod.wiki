@@ -34,8 +34,6 @@ Sprint velocity: 39
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/6c5dd6fa-fec5-41ac-81c7-3b0356ac427c" />
 
 
-Will be updated March 09 2026, software needs a day's delay to calculate properly
-
 ## Sprint Retrospective
 
 <img width="1620" height="765" alt="image" src="https://github.com/user-attachments/assets/213f420b-d44e-42bb-abac-3cfcbe0dbf0a" />
