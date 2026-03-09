@@ -82,4 +82,9 @@ Sprint velocity: 39
 - **Transportation integration:** Adding support for the Concordia shuttle and multiple transportation modes required updating the route rendering logic and adjusting how routes are displayed on the map.
 
 ## Product owner feedback
-
+* Define a task for addressing current sonar issue on main
+* Refer to design pattern commits and PRs in Wiki
+* Add more views for indoor navigation mockups and prepare Figma for the next meeting
+* Add code coverage in sonar
+* Add bug tasks as soon as you find them for better tracking and not missing 
+* Report bug issues in Wiki and explain how did you handle them
