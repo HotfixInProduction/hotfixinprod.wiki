@@ -52,6 +52,7 @@ Sprint velocity: 29
 
 ## Burndown
 
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e872b9b9-5942-4f1a-9b02-a1d20a12ae4f" />
 
 
 ## Sprint Retrospective
