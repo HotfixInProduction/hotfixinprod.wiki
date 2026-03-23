@@ -44,7 +44,9 @@ During this sprint, the team focused on the following:
 | 4.6        | 11         |  PUSHED TO SPRINT 6|
 | **Total**| **33**     |    **30**    |
 
-For US 4.6, out of the planned USP: Completed - 8, Pushed to Sprint 6: 3
+For US 4.6, out of the planned USP: 
+- Completed = 8
+- Pushed to Sprint 6 = 3
 
 Sprint velocity: 29
 
