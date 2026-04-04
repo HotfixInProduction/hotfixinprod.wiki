@@ -60,37 +60,19 @@ Sprint velocity: 15
 
 
 ### What should we keep doing in the next sprint?
-- Thorough and respectful code reviews
-- Plan the tasks to be more spread out and done in an order rather than all towards the end (lower merge conflicts)
-- Testing features locally more thoroughly before pushing
-- **Keeping a shared knowledge base for common solutions and fixes**
+
 
 ### What should we start doing in the next sprint?
-- Dedicate more time for debugging and fixing issues.
-- Adding a "I'm blocked" emoji system in Discord so people don't suffer in silence.
-- Communicate faster after PR are created
-- Work on Task as soon as the Sprint starts, especially completing feature implementation early so we have time to bugfix and HOTFIX
-- **Scheduling mid-sprint check-ins to catch issues early**
+
 
 ### What should we stop doing?
-- Working on features late
-- Rushing PRs close to deadlines
-- Working in isolation for too long
-- Making large PRs that are hard to review
-- Merging without proper testing
-- **Skipping documentation updates when implementing changes**
+
 
 ### What should we do more of?
-- Communicating dependency risks early in the sprint
-- Proactively @mentioning reviewers when a PR is ready on Discord
-- Use your github mail box more proactively
-- Collaborating (pair programming) on tricky parts
-- **Sharing quick demos or screenshots during the sprint to track progress**
+
 
 ### What should we do less of?
-- Underestimating the time it takes for code reviews and QA when planning our sprint capacity
-- Overloading the end of the sprint
-- **Postponing discussions about design decisions until late in the sprint**
+
 
 
 ## Challenges & Adjustments 
