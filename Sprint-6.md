@@ -56,7 +56,6 @@ Sprint velocity: 15
 
 
 ## Sprint Retrospective
-<img width="1588" height="650" alt="image" src="https://github.com/user-attachments/assets/d6b7657c-7d64-4aa0-a0f0-5a3e72a80d5d" />
 
 
 ### What should we keep doing in the next sprint?
