@@ -10,6 +10,7 @@
   - [Sprint 3](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-3)
   - [Sprint 4](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-4)
   - [Sprint 5](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-5)
+  - [Sprint 6](https://github.com/HotfixInProduction/hotfixinprod/wiki/Sprint-6)
 
 - [Architecture](4.-Architecture)
   - [Domain Model](4.-Architecture#42-domain-model)
