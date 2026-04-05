@@ -59,38 +59,50 @@ Sprint velocity: 29
 <img width="1305" height="831" alt="image" src="https://github.com/user-attachments/assets/788bbc62-b74b-4137-aedd-d9fc9ef5f800" />
 
 
-### What should we keep doing in the next sprint?
+## What should we keep doing in the next sprint?
 - Thorough and respectful code reviews
 - Plan the tasks to be more spread out and done in an order rather than all towards the end (lower merge conflicts)
 - Testing features locally more thoroughly before pushing
-- **Keeping a shared knowledge base for common solutions and fixes**
+- Keeping a shared knowledge base for common solutions and fixes
+- Communicate current status and updates of each user story on Discord
+- Making sure that what is written for the user fully gets implemented
+- Planning through Discord and doing in-line code reviews
 
-### What should we start doing in the next sprint?
-- Dedicate more time for debugging and fixing issues.
-- Adding a "I'm blocked" emoji system in Discord so people don't suffer in silence.
-- Communicate faster after PR are created
-- Work on Task as soon as the Sprint starts, especially completing feature implementation early so we have time to bugfix and HOTFIX
-- **Scheduling mid-sprint check-ins to catch issues early**
+## What should we start doing in the next sprint?
+- Dedicate more time for debugging and fixing issues
+- Adding a "I'm blocked" emoji system in Discord so people don't suffer in silence
+- Communicate faster after PRs are created
+- Work on tasks as soon as the sprint starts, especially completing feature implementation early so we have time to bugfix and hotfix
+- Schedule meetings to explain what was done in a PR to the person who has to build on it
+- Set deadlines for each task
+- Working on wiki tasks in parallel with coding tasks
+- Making sure wiki is properly documented as the task is completed rather than waiting till the end
 
-### What should we stop doing?
+## What should we stop doing?
 - Working on features late
 - Rushing PRs close to deadlines
 - Working in isolation for too long
 - Making large PRs that are hard to review
 - Merging without proper testing
-- **Skipping documentation updates when implementing changes**
+- Slow documentation updates when implementing changes
+- Working on tasks at the very last minute
+- Completing tasks last minute
+- Arriving to meetings late and having to repeat what was said earlier. Also, no last minute changes to meeting hours
 
-### What should we do more of?
+## What should we do more of?
 - Communicating dependency risks early in the sprint
 - Proactively @mentioning reviewers when a PR is ready on Discord
-- Use your github mail box more proactively
+- Using your GitHub mailbox more proactively
 - Collaborating (pair programming) on tricky parts
-- **Sharing quick demos or screenshots during the sprint to track progress**
+- Sharing quick demos or screenshots during the sprint to track progress
+- In-line code reviews and suggesting ways to refactor code
+- Feedback during code reviews that have meaning and show depth
+- More discussion about specifics regarding features in certain user stories. Need to suggest more refactoring when reviewing PRs
 
-### What should we do less of?
+## What should we do less of?
 - Underestimating the time it takes for code reviews and QA when planning our sprint capacity
 - Overloading the end of the sprint
-- **Postponing discussions about design decisions until late in the sprint**
+- Leaving last-minute work to the end of the sprint
 
 
 ## Challenges & Adjustments 
