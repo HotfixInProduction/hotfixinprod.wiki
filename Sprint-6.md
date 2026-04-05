@@ -56,22 +56,55 @@ Sprint velocity: 15
 
 
 ## Sprint Retrospective
-
+<img width="1018" height="666" alt="image" src="https://github.com/user-attachments/assets/1f308e8e-2cd5-4522-b17f-04ea94868fdc" />
 
 ### What should we keep doing in the next sprint?
-
+- Keep working earlier on tasks and feature implementation and continue reviewing each others work. It increases quality.
+- In line code reviews as we caught alot of refactoring oppurtunities due to them
+- communicating progress regularly on the team's discord
+- Continue reviewing bugs and review the app and wiki
+- More bug fixes regarding the usability testing results
+- Ask for help sooner instead of being stuck too long
+- Keep PR summaries detailed so it's easier to review
 
 ### What should we start doing in the next sprint?
-
+- Start enforcing a rule where you cannot start coding a new ticket if you currently have a PR waiting for review. Go review someone else's code instead.
+- closing small unfinished tasks earlier before the sprint ends.
+- Catching edge cases early in development
+- Adding more logging for easier debugging
+- Split bigger tasks into smaller chunks before starting
+- Try to review at least one PR each day
 
 ### What should we stop doing?
-
+- Letting PRs sit too long without review
+- Doing last-minute fixes right before deadline
+- Adding more people to review PRs and adding small comments in some issues for better comprehension
+- change weekly meetings time sporadically. A little more heads up would be better
+- Working in isolation for too long
+- communicating later than earlier when blocked
+- Jumping into implementation without thinking through the approach
+- Making small changes without documenting them
 
 ### What should we do more of?
-
+- Quick review on PR's
+- Recap with the whole team on the status of the project, so everyone is on the same level.
+- More reviewers on some PR and more discussion as well
+- writing unit tests before actually implementing the features
+- Add more screenshots in the summary of PRs. It gives an idea of where in the code to look at for the reviewer.
+- checks before merging PRs.
+- Linking PRs to their GitHub issue
+- Work together on harder tickets instead of doing everything solo
+- Give quick updates during the sprint when progress is made
 
 ### What should we do less of?
-
+- Multitasking across too many tickets
+- Last-minute reviews
+- Letting PR's unreviewed for too long
+- switching between unfinished tasks.
+- Waiting until the end of the sprint to close finished tasks
+- Procrastination
+- Delaying tasks until later in the sprint
+- Leaving minor issues unfixed for too long
 
 
 ## Challenges & Adjustments 
