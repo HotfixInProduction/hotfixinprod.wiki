@@ -114,4 +114,5 @@ Sprint velocity: 15
 - **POI Integration:** Integrating POIs into both filtering and routing systems required restructuring parts of the directions logic.  
 
 ## Product owner feedback
-
+Add mockups for settings view (outdoor POIs slider)
+Provide explanation (and screenshots) on how you have translated the usability testing results to issues
